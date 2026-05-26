@@ -8,7 +8,7 @@ app.get('/health', (req, res) => {
 });
 
 app.get('/', (req, res) => {
-  res.type('text').send('Hello from Simple Express App\n');
+  res.type('text').send('Hello Thirumala - i am node app\n');
 });
 
 app.listen(port, () => {
