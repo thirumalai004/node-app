@@ -1,15 +1,12 @@
 {
-  "name": "simple-node-app",
+  "name": "node-app",
   "version": "1.0.0",
-  "description": "A minimal Node.js HTTP server",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node index.js"
-  },
-  "engines": {
-    "node": ">=14"
+    "start": "node server.js"
   },
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
   }
 }
